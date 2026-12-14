@@ -59,7 +59,7 @@ class _QuranTabState extends State<QuranTab> {
             // حقل البحث مع الوظيفة
             buildSearchTextField(),
             SizedBox(height: 20),
-            Text("Most Recent", style: AppTextStyel.whiteBold12),
+            Text("Most Recently", style: AppTextStyel.whiteBold12),
             SizedBox(height: 10),
             // قائمة الأحدث
             if (MostRecentSurasPrefs.surasList.isNotEmpty)
@@ -123,7 +123,7 @@ class _QuranTabState extends State<QuranTab> {
                           maxLines: 1,
                         ),
                         Text(
-                          "${sura.verses} verses",
+                          "${sura.verses} Verses",
                           style: AppTextStyel.blackBold16,
                           overflow: TextOverflow.ellipsis,
                           maxLines: 1,

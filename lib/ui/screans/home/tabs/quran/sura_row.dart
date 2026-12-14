@@ -54,7 +54,7 @@ class SuraRow extends StatelessWidget {
         ),
         SizedBox(height: 4),
         Text(
-          "${sura.verses} verses", // إضافة مسافة بين الرقم و verses
+          "${sura.verses} Verses", // إضافة مسافة بين الرقم و verses
           style: AppTextStyel.whiteBold14,
           overflow: TextOverflow.ellipsis, // حماية إضافية
         )

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:islami/ui/screans/home/tabs/ahadeth/ahadeth_tab.dart';
-import 'package:islami/ui/screans/home/tabs/azkar/azkar_tab.dart';
 import 'package:islami/ui/screans/home/tabs/quran/quran_tab.dart';
 import 'package:islami/ui/screans/home/tabs/radio/radio_tab.dart';
+import 'package:islami/ui/screans/home/tabs/time/time_tab.dart';
 import 'package:islami/ui/screans/home/tabs/sebha/sebha_tab.dart';
 import 'package:islami/ui/utils/app_assets.dart';
 import 'package:islami/ui/utils/app_colors.dart';
@@ -23,7 +23,7 @@ class _HomeState extends State<Home> {
     AhadethTab(),
     SebhaTab(),
     RadioTab(),
-    AzkarTab(),
+    TimeTab(),
   ];
 
   @override
@@ -77,10 +77,10 @@ class _HomeState extends State<Home> {
         ),
         BottomNavigationBarItem(
           icon: buildBottomNavigationBarIcon(
-            AppAssets.icAzkar,
+            AppAssets.icTime,
             selectedIndex == 4,
           ),
-          label: 'Azkar',
+          label: 'Time',
         ),
       ],
     );
